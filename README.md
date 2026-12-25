@@ -19,3 +19,7 @@ This repository holds only the website files. The source code of the mod is not 
 Made by a Brazilian, The Steel Soul. All rights reserved.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+
+## More mods block
+
+Keep `<script src="https://the-steel-soul.github.io/kit/more.js" defer></script>` in the head of every page. It shows the other mods before the footer. Texts and links live only in `kit/more.js`, in the main site repository.

@@ -5,5 +5,5 @@ window.SITE = {
   curseforgeFiles: "https://www.curseforge.com/minecraft/mc-mods/potion-belt/files",
   patreon: "https://www.patreon.com/the_steel_soul",
   site: "https://the-steel-soul.github.io/potion-belt/",
-  version: "1.2.3"
+  version: "1.2.4"
 };

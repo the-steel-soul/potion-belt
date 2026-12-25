@@ -33,7 +33,7 @@
     <div class="menu">
       <a href="#features" data-i18n="nav_features">功能</a><a href="#demo" data-i18n="nav_demo">试玩</a><a href="#wheel" data-i18n="nav_wheel">轮盘与 HUD</a>
       <a href="#bench" data-i18n="nav_bench">工作台</a><a href="#items" data-i18n="nav_items">物品</a><a href="#recipes" data-i18n="nav_recipes">配方</a>
-      <a href="#mechanics" data-i18n="nav_mech">机制</a><a href="#config" data-i18n="nav_config">操作</a><a href="#versions" data-i18n="nav_versions">版本</a>
+      <a href="#mechanics" data-i18n="nav_mech">机制</a><a href="#sounds" data-i18n="nav_sounds">音效</a><a href="#config" data-i18n="nav_config">操作</a><a href="#versions" data-i18n="nav_versions">版本</a>
       <a href="#support" data-i18n="nav_support">支持</a>
     </div>
     <span class="br-top"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">由一位巴西人制作</span></span>
@@ -173,8 +173,21 @@
   </div>
 </section>
 
+<!-- SOUNDS -->
+<section id="sounds" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="snd_t">音效</h2>
+    <p class="lead2" data-i18n="snd_lead">皮革、玻璃、金属与木头。所有音效都是为本模组制作的。点击即可试听。</p>
+    <p class="soon" data-i18n="snd_soon">将在后续更新中加入，首先支持 NeoForge 1.21.1。当前版本仍只使用原版音效。</p>
+    <h3 class="mt-s" data-i18n="snd_belt">腰带</h3><div class="snds" id="sndBelt"></div>
+    <h3 class="mt-s" data-i18n="snd_wheel">药水轮盘</h3><div class="snds" id="sndWheel"></div>
+    <h3 class="mt-s" data-i18n="snd_bench">炼金台</h3><div class="snds" id="sndBench"></div>
+    <p class="note" data-i18n="snd_var">部分音效有多个变体：再次点击可听下一个。</p>
+  </div>
+</section>
+
 <!-- CONFIG -->
-<section id="config" class="sec dark">
+<section id="config" class="sec">
   <div class="wrap">
     <h2 data-i18n="cfg_t">操作与配置</h2>
     <p class="lead2" data-i18n="cfg_lead">所有设置都可以在 模组 → Potion Belt → 配置 中修改。与其他操作冲突的按键显示为红色。</p>
@@ -198,7 +211,7 @@
 </section>
 
 <!-- VERSIONS -->
-<section id="versions" class="sec">
+<section id="versions" class="sec dark">
   <div class="wrap">
     <h2 data-i18n="versions_t">版本与加载器</h2>
     <p class="lead2" data-i18n="versions_lead">请选择与你的 Minecraft 版本和加载器完全对应的 JAR。</p>

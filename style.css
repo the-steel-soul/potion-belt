@@ -145,3 +145,14 @@ footer .ver{color:#aeb3c6;font-size:14px;margin-left:6px}
 .btn.gold{background:#f0b12c;color:#2a1d02;border-color:#ffe08a #9a6b0a #9a6b0a #ffe08a}
 .btn.disabled{cursor:default;opacity:.85}.btn.disabled:hover{filter:none}
 .community{background:radial-gradient(ellipse at top,#4a3416 0%,var(--faixa) 70%)}
+
+/* sounds */
+.soon{display:inline-block;background:#120b05;border-left:6px solid var(--ouro);padding:10px 14px;max-width:80ch}
+.snds{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));margin-top:10px}
+.snd{display:flex;gap:12px;align-items:center;text-align:left;cursor:pointer;background:var(--gui);color:var(--tx);border:4px solid;border-color:#fff #555 #555 #fff;padding:10px 12px;min-height:72px}
+.snd:hover{filter:brightness(1.06)}.snd:active{border-color:#555 #fff #fff #555}
+.snd i{flex:none;width:44px;height:44px;background:var(--cel);border:3px solid;border-color:#373737 #fff #fff #373737;display:grid;place-items:center}
+.snd i::before{content:"";border:10px solid transparent;border-left:15px solid #fff;border-right:0;margin-left:3px}
+.snd.on i{background:#3f7a1b}.snd.on i::before{border:0;width:14px;height:14px;background:#fff;margin:0}
+.snd b{display:block;font:400 25px/1 var(--px)}.snd small{font-size:14px;line-height:1.35;color:#3a3a3a}
+:lang(zh) .snd b,:lang(ja) .snd b,:lang(hi) .snd b{font-size:17px;font-weight:700;line-height:1.3}

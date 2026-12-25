@@ -33,7 +33,7 @@
     <div class="menu">
       <a href="#features" data-i18n="nav_features">特徴</a><a href="#demo" data-i18n="nav_demo">試す</a><a href="#wheel" data-i18n="nav_wheel">ホイールと HUD</a>
       <a href="#bench" data-i18n="nav_bench">作業台</a><a href="#items" data-i18n="nav_items">アイテム</a><a href="#recipes" data-i18n="nav_recipes">レシピ</a>
-      <a href="#mechanics" data-i18n="nav_mech">仕組み</a><a href="#config" data-i18n="nav_config">操作</a><a href="#versions" data-i18n="nav_versions">バージョン</a>
+      <a href="#mechanics" data-i18n="nav_mech">仕組み</a><a href="#sounds" data-i18n="nav_sounds">サウンド</a><a href="#config" data-i18n="nav_config">操作</a><a href="#versions" data-i18n="nav_versions">バージョン</a>
       <a href="#support" data-i18n="nav_support">応援</a>
     </div>
     <span class="br-top"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">ブラジル人が制作</span></span>
@@ -173,8 +173,21 @@
   </div>
 </section>
 
+<!-- SOUNDS -->
+<section id="sounds" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="snd_t">サウンド</h2>
+    <p class="lead2" data-i18n="snd_lead">革、ガラス、金属、木の音。すべてこの Mod のために作りました。クリックで再生できます。</p>
+    <p class="soon" data-i18n="snd_soon">今後のアップデートで追加予定です。最初は NeoForge 1.21.1 に対応します。現在のバージョンはバニラの音だけを使っています。</p>
+    <h3 class="mt-s" data-i18n="snd_belt">ベルト</h3><div class="snds" id="sndBelt"></div>
+    <h3 class="mt-s" data-i18n="snd_wheel">ポーションホイール</h3><div class="snds" id="sndWheel"></div>
+    <h3 class="mt-s" data-i18n="snd_bench">錬金作業台</h3><div class="snds" id="sndBench"></div>
+    <p class="note" data-i18n="snd_var">複数のパターンがある音もあります。もう一度クリックすると次が聞けます。</p>
+  </div>
+</section>
+
 <!-- CONFIG -->
-<section id="config" class="sec dark">
+<section id="config" class="sec">
   <div class="wrap">
     <h2 data-i18n="cfg_t">操作と設定</h2>
     <p class="lead2" data-i18n="cfg_lead">設定はすべて MOD → Potion Belt → Config で変更できます。他の操作と重なるキーは赤で表示されます。</p>
@@ -198,7 +211,7 @@
 </section>
 
 <!-- VERSIONS -->
-<section id="versions" class="sec">
+<section id="versions" class="sec dark">
   <div class="wrap">
     <h2 data-i18n="versions_t">バージョンとローダー</h2>
     <p class="lead2" data-i18n="versions_lead">お使いの Minecraft バージョンとローダーに完全に合う JAR を選んでください。</p>

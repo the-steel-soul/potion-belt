@@ -372,6 +372,7 @@ const fx = v => { const s = v.toFixed(2).replace(/\.?0+$/,''); return ['pt','es'
 function renderTexts(){
   const L = I18N[lang];
   document.documentElement.lang = L._html; document.title = t('title');
+  stopSound(); renderSounds();
   document.querySelector('meta[name=description]').setAttribute('content', t('meta_desc'));
   document.querySelectorAll('[data-i18n]').forEach(el => { el.innerHTML = codeify(t(el.dataset.i18n)); });
   document.querySelectorAll('#rSize option').forEach(o => o.textContent = t('gui_scale', {n: o.dataset.scale}) + ` (${o.value.replace('x', '×')})`);
@@ -444,6 +445,29 @@ function renderTexts(){
   }).join('');
   guiDraw();
 }
+
+// ------------------------------------------------------------ sounds
+const SOUNDS = {
+  sndBelt: {belt_draw: 3, belt_finish: 2, belt_magic_gulp: 2, belt_equip: 2, belt_unequip: 2, belt_craft: 1, belt_slot_empty: 2, belt_cooldown_ready: 1},
+  sndWheel: {wheel_open: 1, wheel_hover: 3, wheel_select: 2, wheel_cancel: 1},
+  sndBench: {bench_open: 2, bench_fill: 3, bench_take: 2}};
+const nextTake = {};
+let audio = null, playing = null;
+function stopSound(){ if (audio) audio.pause(); if (playing) playing.classList.remove('on'); audio = playing = null; }
+function playSound(btn){
+  const k = btn.dataset.snd, takes = +btn.dataset.takes, n = nextTake[k] || 0;
+  nextTake[k] = (n + 1) % takes;
+  stopSound();
+  const a = audio = new Audio(`${B}assets/sounds/${k}${takes > 1 ? n + 1 : ''}.mp3`);
+  playing = btn; btn.classList.add('on');
+  a.onended = a.onerror = () => { if (audio === a) stopSound(); };
+  a.play().catch(() => { if (audio === a) stopSound(); });
+}
+function renderSounds(){
+  for (const [id, list] of Object.entries(SOUNDS)) $(id).innerHTML = Object.entries(list).map(([k, takes]) =>
+    `<button type="button" class="snd" data-snd="${k}" data-takes="${takes}"><i aria-hidden="true"></i><span><b><span class="sr">${esc(t('snd_play'))}: </span>${esc(t('s_' + k))}</b><small>${esc(t('s_' + k + '_d'))}</small></span></button>`).join('');
+}
+document.addEventListener('click', e => { const b = e.target.closest('.snd'); if (b) playSound(b); });
 
 // ------------------------------------------------------------ links + language picker
 function links(){

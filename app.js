@@ -406,10 +406,10 @@ function renderTexts(){
   rows('tierT', [t('th_tier'), t('th_slots'), t('th_per'), t('th_total')], TIERS.map(tr => [`<b class="${tr.cls}">${tr.name}</b>`, tr.slots, tr.per, tr.slots * tr.per]));
   $('accepted').innerHTML = [['#f82423','potion','acc_potion','how_drink'],['#3f7fe0','splash_potion','acc_splash','how_throw'],['#4caf2a','lingering_potion','acc_lingering','how_throw'],['#ffffff','milk_bucket','acc_milk','how_milk']]
     .map(([c,k,n,how]) => `<div><div class="slot sm"><img src="${potionSprite(c,k).toDataURL()}" alt=""></div><b>${esc(t(n))}</b><div class="note">${esc(t(how))}</div></div>`).join('');
-  $('gulpLv').innerHTML = [['I','20%'],['II','40%'],['III','60%']].map(([l, p]) => `<div><b>Magic Gulp ${l}</b><strong>${p}</strong><div class="note">${esc(t('faster'))}</div></div>`).join('');
+  $('gulpLv').innerHTML = [['I','20%'],['II','40%']].map(([l, p]) => `<div><b>Magic Gulp ${l}</b><strong>${p}</strong><div class="note">${esc(t('faster'))}</div></div>`).join('');
   const dash = '—';
-  rows('lootT', [t('th_struct'), 'I', 'II', 'III'], [['s_cleric', 6, 0.75, null], ['s_library', 7, 2, 0.25], ['s_trial', 5, 1.5, 0.5], ['s_mansion', 4, 1, 0.35], ['s_ancient', 3, 1, 0.75]]
-    .map(([k, a, b, c]) => [esc(t(k)), fx(a), fx(b), c == null ? dash : fx(c)]));
+  rows('lootT', [t('th_struct'), 'I', 'II', t('th_any')], [['s_cleric', 6, 0.75], ['s_library', 7, 2], ['s_trial', 5, 1.5], ['s_mansion', 4, 1], ['s_ancient', 3, 1]]
+    .map(([k, a, b]) => [esc(t(k)), `${fx(a)}%`, `${fx(b)}%`, `<b>${fx(a + b)}%</b><div class="note">${esc(t('in_chests').replace('{n}', Math.round(100 / (a + b))))}</div>`]));
   // config
   rows('keysT', [t('th_action'), t('th_key')], [[esc(t('k1')), '<kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd>'], [esc(t('k2')), '<kbd>G</kbd>'], [esc(t('k3')), esc(t('k3v'))], [esc(t('k4')), esc(t('k4v'))], [esc(t('k5')), esc(t('k5v'))]]);
   const H4 = [t('th_opt'), t('th_def'), t('th_range'), t('th_what')], code = s => `<code>${s}</code>`;

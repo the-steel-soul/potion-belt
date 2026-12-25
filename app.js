@@ -448,7 +448,7 @@ function renderTexts(){
 
 // ------------------------------------------------------------ sounds
 const SOUNDS = {
-  sndBelt: {belt_draw: 3, belt_finish: 2, belt_magic_gulp: 2, belt_equip: 2, belt_unequip: 2, belt_craft: 1, belt_slot_empty: 2, belt_cooldown_ready: 1},
+  sndBelt: {belt_craft: 1, belt_slot_empty: 2, belt_cooldown_ready: 1},
   sndWheel: {wheel_open: 1, wheel_hover: 3, wheel_select: 2, wheel_cancel: 1},
   sndBench: {bench_open: 2, bench_fill: 3, bench_take: 2}};
 const nextTake = {};

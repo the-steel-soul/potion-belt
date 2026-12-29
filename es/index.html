@@ -68,7 +68,7 @@
     <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_belt.png" alt=""></div><h3 data-i18n="f1_t">Bebe en un instante</h3><p data-i18n="f1_d">Cada ranura del cinturón tiene su tecla: Z, X, C, V y B. Al pulsarla, la poción se bebe o se lanza directo desde el cinturón.</p><div class="keys"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><canvas id="miniWheel" width="96" height="96"></canvas></div><h3 data-i18n="f2_t">Rueda de pociones</h3><p data-i18n="f2_d">Mantén G, apunta a una porción y suelta. Funciona en combate y corriendo.</p><div class="keys"><kbd>G</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/v_brewing_stand.png" alt=""></div><h3 data-i18n="f3_t">Advanced Alchemy Bench</h3><p data-i18n="f3_d">Una mesa de 2×1 para cargar el cinturón. Cada ranura guarda un tipo de poción.</p></article>
-    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">En tu personaje</h3><p data-i18n="f4_d">Cinturón o bandolera, sobre la armadura, con cada poción que llevas colgando y balanceándose al caminar.</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">En tu personaje</h3><p data-i18n="f4_d">Cinturón o bandolera, sobre la armadura, con cada poción que llevas colgando y balanceándose al caminar. En NeoForge 1.21.1 cuelga la poción real; en las demás versiones, un frasco del color de la poción.</p></article>
   </div>
 </section>
 
@@ -97,7 +97,7 @@
 <section id="wheel" class="sec">
   <div class="wrap">
     <h2 data-i18n="wheel_t">Rueda de pociones</h2>
-    <p class="lead2" data-i18n="wheel_lead">Mantén G, apunta a una porción y suelta para beber. El clic izquierdo también bebe; el clic derecho o soltar en el centro cancela. Ranuras y marco de selección del selector de modo de juego (F3+F4), con separadores entre porciones.</p>
+    <p class="lead2" data-i18n="wheel_lead">La rueda viene desactivada. Para activarla, abre Mods → Potion Belt → Config (en Fabric, pulsa O) y cambia la selección de poción a la rueda. Con ella activa, las teclas de las ranuras dejan de funcionar. Mantén G, apunta a una porción y suelta para beber. El clic izquierdo también bebe; el clic derecho o soltar en el centro cancela. Ranuras y marco de selección del selector de modo de juego (F3+F4), con separadores entre porciones.</p>
     <div class="ctl">
       <label><span data-i18n="ctl_slots">Ranuras</span> <select id="rTier"><option>3</option><option>4</option><option selected>5</option></select></label>
       <label><span data-i18n="ctl_screen">Pantalla</span> <select id="rSize"><option value="480x270" data-scale="4"></option><option value="640x360" data-scale="3"></option><option value="960x540" data-scale="2"></option></select></label>
@@ -195,7 +195,7 @@
     <div class="two">
       <div class="card"><h3 data-i18n="keys_t">Teclas por defecto</h3><table class="stack" id="keysT"></table></div>
       <div class="card"><h3 data-i18n="mode_t">Modo de selección</h3><table><tbody>
-        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">Una tecla por ranura (por defecto).</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">Mantén la tecla de la rueda, apunta y suelta.</td></tr><tr><td><b>BOTH</b></td><td data-i18n="m_both">Las dos formas a la vez.</td></tr></tbody></table></div>
+        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">Una tecla por ranura (por defecto).</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">Mantén la tecla de la rueda, apunta y suelta. En este modo, las teclas de las ranuras no funcionan.</td></tr></tbody></table></div>
     </div>
     <h3 class="mt-s" data-i18n="client_t">Configuración del cliente</h3><div class="card scroll"><table class="stack" id="cfgClient"></table></div>
     <h3 class="mt-s" data-i18n="common_t">Configuración común (servidor)</h3><div class="card scroll"><table class="stack" id="cfgCommon"></table></div>

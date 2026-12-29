@@ -68,7 +68,7 @@
     <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_belt.png" alt=""></div><h3 data-i18n="f1_t">Im Bruchteil einer Sekunde trinken</h3><p data-i18n="f1_d">Jeder Gürtelplatz hat eine eigene Taste: Z, X, C, V und B. Drücken, und der Trank wird direkt vom Gürtel getrunken oder geworfen.</p><div class="keys"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><canvas id="miniWheel" width="96" height="96"></canvas></div><h3 data-i18n="f2_t">Trankrad</h3><p data-i18n="f2_d">G halten, auf ein Segment zielen und loslassen. Funktioniert im Kampf und beim Sprinten.</p><div class="keys"><kbd>G</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/v_brewing_stand.png" alt=""></div><h3 data-i18n="f3_t">Advanced Alchemy Bench</h3><p data-i18n="f3_d">Eine 2×1-Werkbank, um den Gürtel zu befüllen. Jeder Platz fasst eine Trankart.</p></article>
-    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">An deiner Figur</h3><p data-i18n="f4_d">Gürtel oder Bandolier über der Rüstung, mit jedem Trank, den du trägst, der beim Gehen mitschwingt.</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">An deiner Figur</h3><p data-i18n="f4_d">Gürtel oder Bandolier über der Rüstung, mit jedem Trank, den du trägst, der beim Gehen mitschwingt. Auf NeoForge 1.21.1 hängt der echte Trank daran; andere Versionen zeigen ein Fläschchen in der Farbe des Tranks.</p></article>
   </div>
 </section>
 
@@ -97,7 +97,7 @@
 <section id="wheel" class="sec">
   <div class="wrap">
     <h2 data-i18n="wheel_t">Trankrad</h2>
-    <p class="lead2" data-i18n="wheel_lead">G halten, auf ein Segment zielen und zum Trinken loslassen. Linksklick trinkt ebenfalls; Rechtsklick oder Loslassen in der Mitte bricht ab. Plätze und Auswahlrahmen stammen vom Spielmodus-Umschalter (F3+F4), mit Trennlinien zwischen den Segmenten.</p>
+    <p class="lead2" data-i18n="wheel_lead">Das Rad ist anfangs ausgeschaltet. Schalte es unter Mods → Potion Belt → Config ein (auf Fabric O drücken), indem du die Trankauswahl auf das Rad stellst. Solange es an ist, funktionieren die Platztasten nicht. G halten, auf ein Segment zielen und zum Trinken loslassen. Linksklick trinkt ebenfalls; Rechtsklick oder Loslassen in der Mitte bricht ab. Plätze und Auswahlrahmen stammen vom Spielmodus-Umschalter (F3+F4), mit Trennlinien zwischen den Segmenten.</p>
     <div class="ctl">
       <label><span data-i18n="ctl_slots">Plätze</span> <select id="rTier"><option>3</option><option>4</option><option selected>5</option></select></label>
       <label><span data-i18n="ctl_screen">Bildschirm</span> <select id="rSize"><option value="480x270" data-scale="4"></option><option value="640x360" data-scale="3"></option><option value="960x540" data-scale="2"></option></select></label>
@@ -195,7 +195,7 @@
     <div class="two">
       <div class="card"><h3 data-i18n="keys_t">Standardtasten</h3><table class="stack" id="keysT"></table></div>
       <div class="card"><h3 data-i18n="mode_t">Auswahlmodus</h3><table><tbody>
-        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">Eine Taste pro Platz (Standard).</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">Radtaste halten, zielen und loslassen.</td></tr><tr><td><b>BOTH</b></td><td data-i18n="m_both">Beides gleichzeitig.</td></tr></tbody></table></div>
+        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">Eine Taste pro Platz (Standard).</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">Radtaste halten, zielen und loslassen. Die Platztasten sind in diesem Modus aus.</td></tr></tbody></table></div>
     </div>
     <h3 class="mt-s" data-i18n="client_t">Client-Einstellungen</h3><div class="card scroll"><table class="stack" id="cfgClient"></table></div>
     <h3 class="mt-s" data-i18n="common_t">Gemeinsame Einstellungen (Server)</h3><div class="card scroll"><table class="stack" id="cfgCommon"></table></div>

@@ -418,7 +418,7 @@ function renderTexts(){
     [code('showHud'), 'true', '', esc(t('c_showHud'))], [code('hudSide'), 'LEFT', 'LEFT, RIGHT', esc(t('c_hudSide'))],
     [code('hudScale'), fx(1.0) === '1' ? '1.0' : '1,0', `${fx(0.5)} – ${fx(2)}`, esc(t('c_hudScale'))], [code('showKeyNames'), 'true', '', esc(t('c_showKeyNames'))],
     [code('showEmptySlots'), 'true', '', esc(t('c_showEmpty'))], [code('localParticles'), '3', '0 – 20', esc(t('c_localParticles'))],
-    [code('selectionMode'), 'HOTKEYS', 'HOTKEYS, WHEEL, BOTH', esc(t('c_mode'))], [code('beltStyle'), 'STRAIGHT', 'STRAIGHT, LOOP', esc(t('c_style'))]]);
+    [code('selectionMode'), 'HOTKEYS', 'HOTKEYS, WHEEL', esc(t('c_mode'))], [code('beltStyle'), 'STRAIGHT', 'STRAIGHT, LOOP', esc(t('c_style'))]]);
   rows('cfgCommon', H4, [
     [code('particles'), 'true', '', esc(t('c_particles'))], [code('durationMultiplier'), fx(1.0) === '1' ? '1.0' : '1,0', `${fx(0.25)} – ${fx(4)}`, esc(t('c_duration'))],
     [code('allowModdedPotionsFromTag'), 'true', '', codeify(t('c_modded'))], [code('activationCooldownTicks'), '100', '1 – 1200', esc(t('c_cooldown'))],

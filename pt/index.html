@@ -68,7 +68,7 @@
     <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_belt.png" alt=""></div><h3 data-i18n="f1_t">Beba em um instante</h3><p data-i18n="f1_d">Cada slot do cinto tem sua tecla: Z, X, C, V e B. Apertou, a poção é bebida ou arremessada direto do cinto.</p><div class="keys"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><canvas id="miniWheel" width="96" height="96"></canvas></div><h3 data-i18n="f2_t">Roda de poções</h3><p data-i18n="f2_d">Segure G, mire numa fatia e solte. Funciona em combate e correndo.</p><div class="keys"><kbd>G</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/v_brewing_stand.png" alt=""></div><h3 data-i18n="f3_t">Advanced Alchemy Bench</h3><p data-i18n="f3_d">Uma mesa 2×1 para abastecer o cinto. Cada slot guarda um tipo de poção.</p></article>
-    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">No personagem</h3><p data-i18n="f4_d">Cinto ou bandoleira, por cima da armadura, com cada poção que você carrega pendurada e balançando enquanto anda.</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">No personagem</h3><p data-i18n="f4_d">Cinto ou bandoleira, por cima da armadura, com cada poção que você carrega pendurada e balançando enquanto anda. No NeoForge 1.21.1, quem fica pendurada é a poção de verdade; nas outras versões, um frasco na cor da poção.</p></article>
   </div>
 </section>
 
@@ -97,7 +97,7 @@
 <section id="wheel" class="sec">
   <div class="wrap">
     <h2 data-i18n="wheel_t">Roda de poções</h2>
-    <p class="lead2" data-i18n="wheel_lead">Segure G, mire numa fatia e solte para beber. Clique esquerdo também bebe; clique direito ou soltar no centro cancela. Slots e moldura de seleção do seletor de modo de jogo (F3+F4), com separadores entre as fatias.</p>
+    <p class="lead2" data-i18n="wheel_lead">A roda vem desligada. Para ligar, abra Mods → Potion Belt → Config (no Fabric, aperte O) e troque a seleção de poção para Roda. Com ela ligada, as teclas dos slots param de funcionar. Segure G, mire numa fatia e solte para beber. Clique esquerdo também bebe; clique direito ou soltar no centro cancela. Slots e moldura de seleção do seletor de modo de jogo (F3+F4), com separadores entre as fatias.</p>
     <div class="ctl">
       <label><span data-i18n="ctl_slots">Slots</span> <select id="rTier"><option>3</option><option>4</option><option selected>5</option></select></label>
       <label><span data-i18n="ctl_screen">Tela</span> <select id="rSize"><option value="480x270" data-scale="4"></option><option value="640x360" data-scale="3"></option><option value="960x540" data-scale="2"></option></select></label>
@@ -195,7 +195,7 @@
     <div class="two">
       <div class="card"><h3 data-i18n="keys_t">Teclas padrão</h3><table class="stack" id="keysT"></table></div>
       <div class="card"><h3 data-i18n="mode_t">Modo de seleção</h3><table><tbody>
-        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">Uma tecla por slot (padrão).</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">Segura a tecla da roda, mira e solta.</td></tr><tr><td><b>BOTH</b></td><td data-i18n="m_both">As duas formas ao mesmo tempo.</td></tr></tbody></table></div>
+        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">Uma tecla por slot (padrão).</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">Segura a tecla da roda, mira e solta. Nesse modo, as teclas dos slots ficam desligadas.</td></tr></tbody></table></div>
     </div>
     <h3 class="mt-s" data-i18n="client_t">Configuração do cliente</h3><div class="card scroll"><table class="stack" id="cfgClient"></table></div>
     <h3 class="mt-s" data-i18n="common_t">Configuração comum (servidor)</h3><div class="card scroll"><table class="stack" id="cfgCommon"></table></div>

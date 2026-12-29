@@ -68,7 +68,7 @@
     <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_belt.png" alt=""></div><h3 data-i18n="f1_t">瞬间喝下</h3><p data-i18n="f1_d">腰带每个槽位都有自己的按键：Z、X、C、V、B。一按就从腰带上直接喝下或投掷药水。</p><div class="keys"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><canvas id="miniWheel" width="96" height="96"></canvas></div><h3 data-i18n="f2_t">药水轮盘</h3><p data-i18n="f2_d">按住 G，对准一个扇区后松开。战斗和疾跑时也能用。</p><div class="keys"><kbd>G</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/v_brewing_stand.png" alt=""></div><h3 data-i18n="f3_t">高级炼金工作台</h3><p data-i18n="f3_d">一张 2×1 的工作台，用来给腰带装药水。每个槽位只放一种药水。</p></article>
-    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">显示在角色身上</h3><p data-i18n="f4_d">腰带或斜挎带穿在盔甲外面，携带的每瓶药水都挂在上面，走路时会摆动。</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">显示在角色身上</h3><p data-i18n="f4_d">腰带或斜挎带穿在盔甲外面，携带的每瓶药水都挂在上面，走路时会摆动。在 NeoForge 1.21.1 上挂的是真正的药水；其他版本显示与药水同色的小瓶。</p></article>
   </div>
 </section>
 
@@ -97,7 +97,7 @@
 <section id="wheel" class="sec">
   <div class="wrap">
     <h2 data-i18n="wheel_t">药水轮盘</h2>
-    <p class="lead2" data-i18n="wheel_lead">按住 G，对准一个扇区，松开即喝。左键也能喝；右键或在中心松开则取消。槽位和选择框来自游戏模式切换器（F3+F4），扇区之间有分隔线。</p>
+    <p class="lead2" data-i18n="wheel_lead">轮盘默认关闭。请在 Mods → Potion Belt → Config（Fabric 按 O）中把药水选择方式改为轮盘。启用后，槽位按键不再生效。按住 G，对准一个扇区，松开即喝。左键也能喝；右键或在中心松开则取消。槽位和选择框来自游戏模式切换器（F3+F4），扇区之间有分隔线。</p>
     <div class="ctl">
       <label><span data-i18n="ctl_slots">槽位</span> <select id="rTier"><option>3</option><option>4</option><option selected>5</option></select></label>
       <label><span data-i18n="ctl_screen">屏幕</span> <select id="rSize"><option value="480x270" data-scale="4"></option><option value="640x360" data-scale="3"></option><option value="960x540" data-scale="2"></option></select></label>
@@ -195,7 +195,7 @@
     <div class="two">
       <div class="card"><h3 data-i18n="keys_t">默认按键</h3><table class="stack" id="keysT"></table></div>
       <div class="card"><h3 data-i18n="mode_t">选择模式</h3><table><tbody>
-        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">每个槽位一个按键（默认）。</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">按住轮盘键，瞄准后松开。</td></tr><tr><td><b>BOTH</b></td><td data-i18n="m_both">两种方式同时启用。</td></tr></tbody></table></div>
+        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">每个槽位一个按键（默认）。</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">按住轮盘键，瞄准后松开。此模式下槽位按键不可用。</td></tr></tbody></table></div>
     </div>
     <h3 class="mt-s" data-i18n="client_t">客户端配置</h3><div class="card scroll"><table class="stack" id="cfgClient"></table></div>
     <h3 class="mt-s" data-i18n="common_t">通用配置（服务器）</h3><div class="card scroll"><table class="stack" id="cfgCommon"></table></div>

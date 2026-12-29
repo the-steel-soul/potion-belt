@@ -68,7 +68,7 @@
     <article class="feat gui reveal"><div class="ico cel"><img src="assets/img/grandmaster_alchemists_belt.png" alt=""></div><h3 data-i18n="f1_t">Drink in a split second</h3><p data-i18n="f1_d">Each belt slot has its own key: Z, X, C, V and B. Press it and the potion is drunk or thrown straight from the belt.</p><div class="keys"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><canvas id="miniWheel" width="96" height="96"></canvas></div><h3 data-i18n="f2_t">Potion wheel</h3><p data-i18n="f2_d">Hold G, aim at a slice and let go. Works in combat and while sprinting.</p><div class="keys"><kbd>G</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><img src="assets/img/v_brewing_stand.png" alt=""></div><h3 data-i18n="f3_t">Advanced Alchemy Bench</h3><p data-i18n="f3_d">A 2×1 bench to load your belt. Each slot holds one kind of potion.</p></article>
-    <article class="feat gui reveal"><div class="ico cel"><img src="assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">On your character</h3><p data-i18n="f4_d">Belt or bandolier, worn over armour, with every potion you carry hanging from it and swinging as you walk.</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">On your character</h3><p data-i18n="f4_d">Belt or bandolier, worn over armour, with every potion you carry hanging from it and swinging as you walk. On NeoForge 1.21.1 the real potion hangs from it; other versions show a vial in the potion's colour.</p></article>
   </div>
 </section>
 
@@ -97,7 +97,7 @@
 <section id="wheel" class="sec">
   <div class="wrap">
     <h2 data-i18n="wheel_t">Potion wheel</h2>
-    <p class="lead2" data-i18n="wheel_lead">Hold G, aim at a slice and let go to drink. Left click also drinks; right click or letting go in the centre cancels. Slots and selection frame from the game mode switcher (F3+F4), with dividers between slices.</p>
+    <p class="lead2" data-i18n="wheel_lead">The wheel starts turned off. Turn it on in Mods → Potion Belt → Config (on Fabric, press O) by setting Potion selection to Wheel. While it is on, the slot keys stop working. Hold G, aim at a slice and let go to drink. Left click also drinks; right click or letting go in the centre cancels. Slots and selection frame from the game mode switcher (F3+F4), with dividers between slices.</p>
     <div class="ctl">
       <label><span data-i18n="ctl_slots">Slots</span> <select id="rTier"><option>3</option><option>4</option><option selected>5</option></select></label>
       <label><span data-i18n="ctl_screen">Screen</span> <select id="rSize"><option value="480x270" data-scale="4"></option><option value="640x360" data-scale="3"></option><option value="960x540" data-scale="2"></option></select></label>
@@ -195,7 +195,7 @@
     <div class="two">
       <div class="card"><h3 data-i18n="keys_t">Default keys</h3><table class="stack" id="keysT"></table></div>
       <div class="card"><h3 data-i18n="mode_t">Selection mode</h3><table><tbody>
-        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">One key per slot (default).</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">Hold the wheel key, aim and release.</td></tr><tr><td><b>BOTH</b></td><td data-i18n="m_both">Both at once.</td></tr></tbody></table></div>
+        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">One key per slot (default).</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">Hold the wheel key, aim and release. Slot keys are off in this mode.</td></tr></tbody></table></div>
     </div>
     <h3 class="mt-s" data-i18n="client_t">Client config</h3><div class="card scroll"><table class="stack" id="cfgClient"></table></div>
     <h3 class="mt-s" data-i18n="common_t">Common config (server)</h3><div class="card scroll"><table class="stack" id="cfgCommon"></table></div>

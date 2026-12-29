@@ -68,7 +68,7 @@
     <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_belt.png" alt=""></div><h3 data-i18n="f1_t">Buvez en un instant</h3><p data-i18n="f1_d">Chaque emplacement de la ceinture a sa touche : Z, X, C, V et B. Appuyez et la potion est bue ou lancée directement depuis la ceinture.</p><div class="keys"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><canvas id="miniWheel" width="96" height="96"></canvas></div><h3 data-i18n="f2_t">Roue de potions</h3><p data-i18n="f2_d">Maintenez G, visez une portion et relâchez. Fonctionne en combat et en sprint.</p><div class="keys"><kbd>G</kbd></div></article>
     <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/v_brewing_stand.png" alt=""></div><h3 data-i18n="f3_t">Advanced Alchemy Bench</h3><p data-i18n="f3_d">Un établi 2×1 pour remplir la ceinture. Chaque emplacement contient un seul type de potion.</p></article>
-    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">Sur votre personnage</h3><p data-i18n="f4_d">Ceinture ou bandoulière, par-dessus l'armure, avec chaque potion transportée accrochée et qui se balance quand vous marchez.</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/grandmaster_alchemists_bandolier.png" alt=""></div><h3 data-i18n="f4_t">Sur votre personnage</h3><p data-i18n="f4_d">Ceinture ou bandoulière, par-dessus l'armure, avec chaque potion transportée accrochée et qui se balance quand vous marchez. Sur NeoForge 1.21.1, c'est la vraie potion qui pend ; les autres versions affichent une fiole de la couleur de la potion.</p></article>
   </div>
 </section>
 
@@ -97,7 +97,7 @@
 <section id="wheel" class="sec">
   <div class="wrap">
     <h2 data-i18n="wheel_t">Roue de potions</h2>
-    <p class="lead2" data-i18n="wheel_lead">Maintenez G, visez une portion et relâchez pour boire. Le clic gauche boit aussi ; le clic droit ou relâcher au centre annule. Emplacements et cadre de sélection du sélecteur de mode de jeu (F3+F4), avec des séparateurs entre les portions.</p>
+    <p class="lead2" data-i18n="wheel_lead">La roue est désactivée au départ. Activez-la dans Mods → Potion Belt → Config (sur Fabric, appuyez sur O) en réglant la sélection de potion sur la roue. Tant qu'elle est active, les touches des emplacements ne fonctionnent plus. Maintenez G, visez une portion et relâchez pour boire. Le clic gauche boit aussi ; le clic droit ou relâcher au centre annule. Emplacements et cadre de sélection du sélecteur de mode de jeu (F3+F4), avec des séparateurs entre les portions.</p>
     <div class="ctl">
       <label><span data-i18n="ctl_slots">Emplacements</span> <select id="rTier"><option>3</option><option>4</option><option selected>5</option></select></label>
       <label><span data-i18n="ctl_screen">Écran</span> <select id="rSize"><option value="480x270" data-scale="4"></option><option value="640x360" data-scale="3"></option><option value="960x540" data-scale="2"></option></select></label>
@@ -195,7 +195,7 @@
     <div class="two">
       <div class="card"><h3 data-i18n="keys_t">Touches par défaut</h3><table class="stack" id="keysT"></table></div>
       <div class="card"><h3 data-i18n="mode_t">Mode de sélection</h3><table><tbody>
-        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">Une touche par emplacement (par défaut).</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">Maintenir la touche de la roue, viser et relâcher.</td></tr><tr><td><b>BOTH</b></td><td data-i18n="m_both">Les deux à la fois.</td></tr></tbody></table></div>
+        <tr><td><b>HOTKEYS</b></td><td data-i18n="m_hot">Une touche par emplacement (par défaut).</td></tr><tr><td><b>WHEEL</b></td><td data-i18n="m_wheel">Maintenir la touche de la roue, viser et relâcher. Les touches des emplacements sont désactivées dans ce mode.</td></tr></tbody></table></div>
     </div>
     <h3 class="mt-s" data-i18n="client_t">Configuration client</h3><div class="card scroll"><table class="stack" id="cfgClient"></table></div>
     <h3 class="mt-s" data-i18n="common_t">Configuration commune (serveur)</h3><div class="card scroll"><table class="stack" id="cfgCommon"></table></div>
